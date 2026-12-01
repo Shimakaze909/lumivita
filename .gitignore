@@ -1,0 +1,7 @@
+app/build/
+plugin/*.o
+plugin/*.elf
+plugin/*.velf
+plugin/*.skprx
+LumiVita.vpk
+Thumbs.db
