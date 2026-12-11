@@ -7,6 +7,19 @@ PS button LED and game card LED.
 
 - `lumivita.skprx` — kernel plugin (pattern engine, polls command file)
 - `LumiVita.vpk`  — Live Area app (preset picker)
+- `app-ui/`       — source of LumiVita UI (`LUMIVITA2`), the touch interface
+
+## Building the UI app
+
+Needs VitaSDK and CMake 3.10+:
+
+```
+cd app-ui
+VITASDK=/path/to/vitasdk ./build.sh
+```
+
+Produces `app-ui/build/vita_lumivita.vpk`, a second bubble (`LUMIVITA2`)
+that sits alongside the original app without displacing it.
 
 ## Install
 
